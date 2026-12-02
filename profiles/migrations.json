@@ -406,6 +406,41 @@
           "to": "Bliss_v2.1.2_IKKI_(Chocapic13_Shaders_edit) + Clrwl_1.0.5.zip"
         }
       ]
+    },
+    {
+      "id": "2026-12-dh-low-2block-q-low-r96",
+      "edition": "*",
+      "level": "low",
+      "changes": [
+        {
+          "file": "minecraft/config/DistantHorizons.toml",
+          "format": "toml",
+          "key": "client.advanced.graphics.quality.maxHorizontalResolution",
+          "from": "BLOCK",
+          "to": "TWO_BLOCKS"
+        },
+        {
+          "file": "minecraft/config/DistantHorizons.toml",
+          "format": "toml",
+          "key": "client.advanced.graphics.quality.horizontalQuality",
+          "from": "MEDIUM",
+          "to": "LOW"
+        },
+        {
+          "file": "minecraft/config/DistantHorizons.toml",
+          "format": "toml",
+          "key": "client.advanced.graphics.quality.lodChunkRenderDistanceRadius",
+          "from": 150,
+          "to": 96
+        },
+        {
+          "file": "minecraft/config/DistantHorizons.toml",
+          "format": "toml",
+          "key": "client.advanced.graphics.enableSsao",
+          "from": true,
+          "to": false
+        }
+      ]
     }
   ]
 }

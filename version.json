@@ -1,8 +1,15 @@
 {
-  "version": "4.0",
-  "released": "2026-11-23",
+  "version": "4.1",
+  "released": "2026-12-03",
   "mc_version": "1.21.1",
   "changelog": [
+    {
+      "version": "4.1",
+      "date": "2026-12-03",
+      "notes": [
+        "軽量化・最適化・リソースパック修正"
+      ]
+    },
     {
       "version": "4.0",
       "date": "2026-11-23",

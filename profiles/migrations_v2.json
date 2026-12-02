@@ -1,0 +1,45 @@
+{
+  "comment": "ツール 1.4.2 から読む 2 つ目の移しの表 (1.4.1 までのツールは読まない)。同じ鍵に重ねる移し・ram_below_gb の条件はここへ書く。運営 2026-11-27「1.配ります」「2.それで良いと思います」。根拠 = vault optimize/40 §9 の 11-27 の行 (連なり M9〜M12) 2026-12-02 dev: 配信の前に JvmArgs の段を 1 つにまとめた = agent 0.0.3 の行 → agent 0.0.4 + G1 の目当て 50 ms + 置き場 512 MB (運営 11-27「1.配ります」・11-28 から IKKI beta で同じ行・連なり M26 / M44)。下の段 (1 つ目の表の agent 0.0.3) と同じ jar も requires に付ける",
+  "migrations": [
+    {
+      "id": "2026-12-jvm-agent4-g1-cc512-win",
+      "edition": "windows",
+      "level": "*",
+      "all_or_nothing": true,
+      "requires": [
+        {
+          "file": "minecraft/ikki_agents/ikki_resolver_agent-0.0.3.jar",
+          "sha256": "227b9a1a535b27ca2b529874f003f51df3aaa4bde9c290803133cde34df3a2d6"
+        },
+        {
+          "file": "minecraft/ikki_agents/ikki_resolver_agent-0.0.4.jar",
+          "sha256": "ee020e0f4b3888fd9e7e8a6a2e7533ee2ee9144930802f80985a6d1f15df72fb"
+        }
+      ],
+      "changes": [
+        {
+          "file": "instance.cfg",
+          "format": "properties",
+          "key": "JvmArgs",
+          "from": "-javaagent:ikki_agents/ikki_resolver_agent-0.0.3.jar",
+          "to": "-javaagent:ikki_agents/ikki_resolver_agent-0.0.4.jar -XX:MaxGCPauseMillis=50 -XX:ReservedCodeCacheSize=512m -XX:MetaspaceSize=512m"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-heap-9000-ram16-win",
+      "edition": "windows",
+      "level": "*",
+      "ram_below_gb": 20,
+      "changes": [
+        {
+          "file": "instance.cfg",
+          "format": "properties",
+          "key": "MaxMemAlloc",
+          "from": "11000",
+          "to": "9000"
+        }
+      ]
+    }
+  ]
+}
