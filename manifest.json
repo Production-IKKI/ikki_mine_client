@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-23T04:57:53+00:00",
- "commit": "2a3286888ad35d87be08f72255ca249301a2fbaf",
+ "generated": "2026-12-02T16:28:46+00:00",
+ "commit": "86b8982048caf0007ec80ab3f0bc19ca76c785d5",
  "files": {
   "icon.png": {
    "sha256": "81c2fc60c2db2f01ddaa5dbacc909af584689ef68eb44708506e7bc5a28bf451",
@@ -2851,8 +2851,8 @@
    "size": 105
   },
   "minecraft/config/modernfix-mixins.properties": {
-   "sha256": "a00b55af260760babbe1c136f894dcf4bf0b2a73ea4e575fa2c9948233629fec",
-   "size": 5578
+   "sha256": "80ffcec7594a151de5ca965942e5e03e880ac2a11f1e2a5120446c7d9a4e4235",
+   "size": 5650
   },
   "minecraft/config/modonomicon-client.toml": {
    "sha256": "f7301ac5c174fd4958b6a7bbca7d6211da2f4ac83f85ef87e55461a2110f9044",
@@ -3371,7 +3371,7 @@
    "size": 169153
   },
   "minecraft/config/sound_physics_remastered/soundphysics.properties": {
-   "sha256": "2039f81d6b8b72d1a61512a548b083e0bf52793f0fd8c6001b2fa5786362c23c",
+   "sha256": "a43941cb522b37a0d6e6db4fbe41699ffa901524428d3aaf1f9cdb905ff4a042",
    "size": 5103
   },
   "minecraft/config/sounds/event.json": {
@@ -3921,6 +3921,10 @@
   "minecraft/ikki_agents/ikki_resolver_agent-0.0.3.jar": {
    "sha256": "227b9a1a535b27ca2b529874f003f51df3aaa4bde9c290803133cde34df3a2d6",
    "size": 16216
+  },
+  "minecraft/ikki_agents/ikki_resolver_agent-0.0.4.jar": {
+   "sha256": "ee020e0f4b3888fd9e7e8a6a2e7533ee2ee9144930802f80985a6d1f15df72fb",
+   "size": 20817
   },
   "minecraft/kubejs/README.txt": {
    "sha256": "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af",
@@ -5774,9 +5778,9 @@
    "sha256": "4f45fdfaadc70044c60878a820667da5238727803502777b411466fb6eda0548",
    "size": 14393333
   },
-  "minecraft/mods/ikki-client-sync-1.0.1.jar": {
-   "sha256": "41714cb9504f3917527df537aae473b928aa8460c946de519be2a3d13bc59e3a",
-   "size": 40114
+  "minecraft/mods/ikki-client-sync-1.0.2.jar": {
+   "sha256": "d45b74130d22891f5b06ae9bcb8287aa5af2806ef09f56666377e6c642f569d4",
+   "size": 41993
   },
   "minecraft/mods/ikki-maid-curios-1.7.0.jar": {
    "sha256": "ac2334f8516cc4e353151f6d01345d843e071876393a147e82a55a4b1d345eb8",
@@ -5786,9 +5790,9 @@
    "sha256": "239e81af7c95867e533fdccc34714657cb49493f0cc7d523f48573710c8644c0",
    "size": 3089
   },
-  "minecraft/mods/ikki_optpatch_fixes_both-0.1.23.jar": {
-   "sha256": "cfbfa60d207667afee90ea8268de062aa177ccd4dd1048a95f41b9e56017a14a",
-   "size": 292385
+  "minecraft/mods/ikki_optpatch_fixes_both-0.1.31.jar": {
+   "sha256": "677c6041850f9392a3aa9affd8cf19500ea64d47a0b4c4e23280c9ceb2adf87f",
+   "size": 364036
   },
   "minecraft/mods/ikki_optpatch_gamerules-0.0.1.jar": {
    "sha256": "f1f4818a37b7d24950c0a3dffff7127c264b400322f388b3a994ff0474bc230a",
@@ -5798,9 +5802,13 @@
    "sha256": "0b504626e4c84fa5eb59f56a498075e32d686c1eca5407674e150d8ec8f6d692",
    "size": 4792
   },
-  "minecraft/mods/ikki_optpatch_lite-0.0.53.jar": {
-   "sha256": "b3dc2414cbc3616233ff09c691026fbcabc492a26dc66df045b96fb8c60c726b",
-   "size": 793229
+  "minecraft/mods/ikki_optpatch_lite-0.4.2.jar": {
+   "sha256": "0c47835f744d20aa8da501ab782475f26927bf15be85d4e47ed2210de988dc96",
+   "size": 1805459
+  },
+  "minecraft/mods/ikki_optpatch_mem-0.0.13.jar": {
+   "sha256": "e0f101547845239c3d332322da00e8a94d60794c90c56f6aee68ec24a0728009",
+   "size": 95758
   },
   "minecraft/mods/ikkilobbyhud-1.0.0.jar": {
    "sha256": "d8902f7f124362eef19798a77bb33def21e453a38a59678b95f732a9c3114294",
@@ -6715,8 +6723,8 @@
    "size": 25543
   },
   "minecraft/resourcepacks/ikki_add_assets.zip": {
-   "sha256": "2d4656324fb5808358b6a828966666876a8429ea9bb598cf6ca2ded6f3e4b0cb",
-   "size": 43597868
+   "sha256": "2b48f8c735cbc4e40342be8b9ce0bee5121c21d60eef10284eb93a7158b36da9",
+   "size": 43599955
   },
   "minecraft/resourcepacks/ikki_boss_client.zip": {
    "sha256": "aec44cb4d1e807101dd6080aa302cdd7047c9505c2495530502a5b7850cfacb9",
@@ -11915,8 +11923,8 @@
    "size": 896
   },
   "profiles/mac-low/minecraft/config/DistantHorizons.toml": {
-   "sha256": "939cf699f7813eb6dfaa5cc09a79b3e3e36c68e84c6e8d2ed23053131822658b",
-   "size": 33021
+   "sha256": "8e2e59b1fcd55bee591aad181ace5a187b5524365844c2eb0bf327cbc6b1f99e",
+   "size": 33023
   },
   "profiles/mac-low/minecraft/config/badoptimizations.txt": {
    "sha256": "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9",
@@ -11971,8 +11979,12 @@
    "size": 879
   },
   "profiles/migrations.json": {
-   "sha256": "79250f226a130adc6e8fd33362d60fded883a8fe88626823c7e4963fc3eda256",
-   "size": 10603
+   "sha256": "0fba25e09b5769983138f2fb050f31dccb862467162b3dddc7c22eaba1edc343",
+   "size": 11645
+  },
+  "profiles/migrations_v2.json": {
+   "sha256": "99568ec1e8a891cee83b2cbd5852e1c30723095415cfd386a610be935bc65809",
+   "size": 1909
   },
   "profiles/windows-high/minecraft/config/DistantHorizons.toml": {
    "sha256": "f89b69f155cb9a387dd47d81f7df5b0dcda90cf81f2cbbcf46396e4f039cc327",
@@ -12031,8 +12043,8 @@
    "size": 850
   },
   "profiles/windows-low/minecraft/config/DistantHorizons.toml": {
-   "sha256": "939cf699f7813eb6dfaa5cc09a79b3e3e36c68e84c6e8d2ed23053131822658b",
-   "size": 33021
+   "sha256": "8e2e59b1fcd55bee591aad181ace5a187b5524365844c2eb0bf327cbc6b1f99e",
+   "size": 33023
   },
   "profiles/windows-low/minecraft/config/badoptimizations.txt": {
    "sha256": "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9",
@@ -12087,8 +12099,8 @@
    "size": 850
   },
   "version.json": {
-   "sha256": "169d72312fdabbcb79a6098e907a01396eb7824184e061b49abae4163418ed7c",
-   "size": 3687
+   "sha256": "39f79c1499883d8707930c19b51faae33e0c32e48200a0daf429be501e341004",
+   "size": 3839
   }
  }
 }
